@@ -1,0 +1,22 @@
+spring:
+  datasource:
+    url: jdbc:h2:mem:testdb
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  data:
+    redis:
+      host: localhost
+      port: 6379
+
+jwt:
+  secret: test-secret-key-must-be-at-least-256-bits-long-for-hmac-sha-signing-algorithm!!
+  expiration: 86400000
+
+app:
+  recommendations:
+    cache-ttl: 60
+    max-results: 5
